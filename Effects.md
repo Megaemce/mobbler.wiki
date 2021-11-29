@@ -1,4 +1,4 @@
-### Distortion
+## Distortion
 <table>
 <tr>
 <td>
@@ -28,7 +28,7 @@ Parameters:
 </tr>
 </table>
 
-### Delay effect
+## Delay effect
 <table>
 <tr>
 <td>
@@ -53,7 +53,7 @@ Parameters:
 </tr>
 </table>
 
-### Flanger
+## Flanger
 <table>
 <tr>
 <td>
@@ -79,7 +79,7 @@ Parameters:
 </tr>
 </table>
 
-### Reverb
+## Reverb
 <table>
 <tr>
 <td>
@@ -107,8 +107,7 @@ Parameters:
 </tr>
 </table>
 
-
-### Tremolo (Gain)
+## Tremolo (Gain)
 <table>
 <tr>
 <td>
@@ -131,7 +130,7 @@ Parameters:
 </tr>
 </table>
 
-### Tremolo (Panner)
+## Tremolo (Panner)
 <table>
 <tr>
 <td>
