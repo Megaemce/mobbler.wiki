@@ -2,7 +2,11 @@ Learn how to recreate some of the modules available in [Effects](https://github.
 
 ## Recreating [Tremolo (Gain)](https://github.com/Megaemce/mobbler/wiki/Effects#tremolo-gain) effect
 Level: ★☆☆☆☆
-1. Create `Gain` module and rename (hover mouse over title for 1.5s) it to `Input & Output`
+
+> To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li></ul>
+
+Instruction:
+1. Create `Gain` module and rename it to `Input & Output`
 2. Create `Oscillator` module
    - Leave `sine` type
    - Change `Frequency` value to `3 Hz` 
@@ -15,11 +19,14 @@ Level: ★☆☆☆☆
 ## Recreating [Reverb](https://github.com/Megaemce/mobbler/wiki/Effects#reverb) effect
 Level: ★★☆☆☆
 
+> To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li><li>[How to rename parameter](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)</li></ul>
+
+Instruction:
 1. Create four `Gain` modules
-   - Rename (hover mouse over title for 1.5s) first `Gain` module to `Input`
+   - Rename first `Gain` module to `Input`
    - Rename second `Gain` module to `Output`
    - Rename third `Gain` module to `Wetness`
-     - Change `Wetness`'s gain name to `Wetness` (hover mouse over parameter name for 1.5s)
+     - Change `Wetness`'s gain name to `Wetness`
    - Rename fourth `Gain` module to `Dryness`
      - Change `Dryness`'s gain name to `Dryness`
 2. Create one `Convoler` module
@@ -36,14 +43,17 @@ Level: ★★☆☆☆
 ## Recreating [Delay effect](https://github.com/Megaemce/mobbler/wiki/Effects#delay-effect)
 Level: ★★★☆☆
 
+> To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li><li>[How to rename parameter](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)</li><li>[How to open parameter's debug option](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)</li></ul>
+
+Instruction:
 1. Create four `Gain` modules
    - Rename (hover mouse over title for 1.5s) first `Gain` module to `Input`
    - Rename second `Gain` module to `Output`
    - Rename third `Gain` module to `Wetness`
-     - Change `Wetness`'s gain name to `Wetness` (hover mouse over parameter name for 1.5s)
+     - Change `Wetness`'s gain name to `Wetness`
    - Rename fourth `Gain` module to `Duration`
      - Change `Duration`'s gain name to `Duration`
-       - Open debug option for `Duration` slider (hover mouse over slider value for 1s)
+       - Open debug option for `Duration` slider
          - Change `Max` to `1`
 2. Create one `Delay` module
 3. Connect them them as follows:
@@ -60,12 +70,15 @@ Level: ★★★☆☆
 ## Recreating [Flanger](https://github.com/Megaemce/mobbler/wiki/Effects#flanger) effect
 Level: ★★★★★
 
+> To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li><li>[How to rename parameter](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)</li><li>[How to open parameter's debug option](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)</li></ul>
+
+Instruction:
 1. Create four `Gain` modules
    - Rename (hover mouse over title for 1.5s) first `Gain` module to `Input`
    - Rename second `Gain` module to `Output`
-   - Rename third `Gain` module to `Feedback` (hover mouse over parameter name for 1.5s)
+   - Rename third `Gain` module to `Feedback`
      - Rename `Feedback`'s gain name to `Feedback`
-       - Open debug option for `Feedback` slider (hover mouse over slider value for 1s)
+       - Open debug option for `Feedback` slider
          - Change `Max` to `1`
          - Change `Current` to `0.5` 
    - Rename fourth `Gain` module to `Depth`
