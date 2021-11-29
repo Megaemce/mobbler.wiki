@@ -41,6 +41,6 @@ If you are willing to control modules even more you can open debug console which
 1. Go to the paramater that you want to edit
 2. Hover mouse over slider *value* for 1s
 3. Parameter's console will open right below the slider 
-4. You can hide it by clicking on the hide button (double ^ in the bottom)
+4. You can colapse it by clicking on the hide button (<img src="https://github.com/Megaemce/mobbler/blob/main/img/hide.svg" height="14px">)
 
 ![Opening parameter's console](https://github.com/Megaemce/mobbler/blob/main/img/openingDebug.gif)
