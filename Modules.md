@@ -17,14 +17,30 @@ Modules are divied into four categories:
 # Editing
 Some attributes of modules can be modified by user
 
-## Renaming nmodule
+## Renaming modules
 
+1. Hover mouse over module title for 1.5s
+2. When the cursor will change you can start typing
+3. Save the name just by moving the mouse from the title 
+
+> TODO: Add gif
 
 ## Renaming parameters
+
+1. Hover mouse over parameter name for 1.5s
+2. When the cursor will change you can start typing
+3. Save the name just by moving the mouse from the parameter name
+
+> TODO: Add gif
 
 # Debug console
 If you are willing to control modules even more you can open debug console which allows you to modify all of its parameter's settings
 
 ## Opening parameter's console
 
+1. Go to the paramater that you want to edit
+2. Hover mouse over slider *value* for 1s
+3. Parameter's console will open right below the slider 
+4. You can hide it by clicking on the hide button (double ^ in the bottom)
 
+> TODO: Add gif
