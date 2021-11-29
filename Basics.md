@@ -113,7 +113,7 @@ Parameters:
 <td>
 Description:
 <ul>
-<li>Increases in audio signal strength</li>
+<li>Increases audio signal strength</li>
 </ul>
 Input-output type:
 <ul>
