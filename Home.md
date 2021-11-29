@@ -2,9 +2,9 @@ Welcome to the <img src="https://github.com/Megaemce/mobbler/raw/main/img/mobble
 
 You can learn here some basics like:
 * [What is module and what types they do have](https://github.com/Megaemce/mobbler/wiki/Modules)?
-* How can I change module's name?
-* How can I change module's parameter name?
-* How can I open parameter console? 
+* [How can I change module's name](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)?
+* [How can I change module's parameter name](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)?
+* [How can I open parameter's debug console](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)? 
 
 But you can also read about every module:
 * [Inputs](https://github.com/Megaemce/mobbler/wiki/Inputs) modules:
