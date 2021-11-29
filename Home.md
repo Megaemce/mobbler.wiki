@@ -1,4 +1,4 @@
-Welcome to the <img src="https://github.com/Megaemce/mobbler/raw/main/img/mobbler_word.svg" height="14px"/> wiki - tool for analog music creation and realtime visual performance in your browser. 
+Welcome to the <a href="https://github.com/Megaemce/mobbler"><img src="https://github.com/Megaemce/mobbler/raw/main/img/mobbler_word.svg" height="14px"/></a> wiki - tool for analog music creation and realtime visual performance in your browser. 
 
 You can learn here some basics like:
 * [What is module and what types they do have](https://github.com/Megaemce/mobbler/wiki/Modules)?
