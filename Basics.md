@@ -1,4 +1,4 @@
-### Biquad filter
+## Biquad filter
 <table>
 <tr>
 <td>
@@ -29,7 +29,7 @@ Parameters:
 </tr>
 </table>
 
-### Convoler
+## Convoler
 <table>
 <tr>
 <td>
@@ -53,7 +53,7 @@ Options:
 </tr>
 </table> 
 
-### Delay
+## Delay
 <table>
 <tr>
 <td>
@@ -77,7 +77,7 @@ Parameters:
 </table>
 
 
-### Dynamics compressor
+## Dynamics compressor
 <table>
 <tr>
 <td>
@@ -104,7 +104,7 @@ Parameters:
 </tr>
 </table>
 
-### Gain
+## Gain
 <table>
 <tr>
 <td>
@@ -127,7 +127,7 @@ Parameters:
 </tr>
 </table>
 
-### Stereo panner
+## Stereo panner
 <table>
 <tr>
 <td>
