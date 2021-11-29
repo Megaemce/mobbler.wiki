@@ -9,7 +9,22 @@ However there are also input-only and output-only modules as well.
 | "_Output_" module with audio input (on the top left) and without any output cable nor parameters' input | "_Delay Effect_" module with audio input, output cable (on the right) and three parameter's inputs (_wetness_, _delay time_ and _feedback_ in the bottom) | "_Oscillator_" module without audio input and with output cable and two parameter's input (_frequency_ and _detune_) |
 
 Modules are divied into four categories:
-* Inputs
-* Basics
-* Effects
-* Outputs
+* [Inputs](https://github.com/Megaemce/mobbler/wiki/Inputs)
+* [Basics](https://github.com/Megaemce/mobbler/wiki/Basics)
+* [Effects](https://github.com/Megaemce/mobbler/wiki/Effects)
+* [Outputs](https://github.com/Megaemce/mobbler/wiki/Outputs)
+
+# Editing
+Some attributes of modules can be modified by user
+
+## Renaming nmodule
+
+
+## Renaming parameters
+
+# Debug console
+If you are willing to control modules even more you can open debug console which allows you to modify all of its parameter's settings
+
+## Opening parameter's console
+
+
