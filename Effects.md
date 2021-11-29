@@ -131,7 +131,7 @@ Parameters:
 </tr>
 </table>
 
-### Tremolo (Stereo)
+### Tremolo (Panner)
 <table>
 <tr>
 <td>
