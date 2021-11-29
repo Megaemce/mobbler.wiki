@@ -74,7 +74,7 @@ Level: ★★★★★
 
 Instruction:
 1. Create four `Gain` modules
-   - Rename (hover mouse over title for 1.5s) first `Gain` module to `Input`
+   - Rename first `Gain` module to `Input`
    - Rename second `Gain` module to `Output`
    - Rename third `Gain` module to `Feedback`
      - Rename `Feedback`'s gain name to `Feedback`
