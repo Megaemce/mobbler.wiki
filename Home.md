@@ -1,35 +1,39 @@
 Welcome to the <img src="https://github.com/Megaemce/mobbler/raw/main/img/mobbler_word.svg" height="14px"/> wiki - tool for analog music creation and realtime visual performance in your browser. 
 
 You can learn here some basics like:
-* What is module and what types they do have?
+* [What is module and what types they do have](https://github.com/Megaemce/mobbler/wiki/Modules)?
 * How can I change module's name?
 * How can I change module's parameter name?
 * How can I open parameter console? 
 
 But you can also read about every module:
-* Inputs modules:
-  * Audio source
-  * Oscillator
-  * Live input
-* Bascic modules:
-  * Biquad filter
-  * Convoler
-  * Delay
-  * Dynamics compressor
-  * Gain
-  * Stero panner
-* Effects:
-  * Distortion
-  * Delay effect
-  * Flanger
-  * Reverb
-  * Tremolo (Gain)
-  * Tremolo (Panner)
-* Output modules:
-  * Analyser
-  * Output
-  * Visualisation
+* [Inputs](https://github.com/Megaemce/mobbler/wiki/Inputs) modules:
+  * [Audio source](https://github.com/Megaemce/mobbler/wiki/Inputs#audio-sources)
+  * [Oscillator](https://github.com/Megaemce/mobbler/wiki/Inputs#oscillator)
+  * [Live input](https://github.com/Megaemce/mobbler/wiki/Inputs#live-input)
+* [Basic](https://github.com/Megaemce/mobbler/wiki/Basics] modules:
+  * [Biquad filter](https://github.com/Megaemce/mobbler/wiki/Basics#biquad-filter)
+  * [Convoler](https://github.com/Megaemce/mobbler/wiki/Basics#convoler)
+  * [Delay](https://github.com/Megaemce/mobbler/wiki/Basics#delay)
+  * [Dynamics compressor](https://github.com/Megaemce/mobbler/wiki/Basics#dynamics-compressor)
+  * [Gain](https://github.com/Megaemce/mobbler/wiki/Basics#gain)
+  * [Stero panner](https://github.com/Megaemce/mobbler/wiki/Basics#stereo-panner)
+* [Effects](https://github.com/Megaemce/mobbler/wiki/Effects):
+  * [Distortion](https://github.com/Megaemce/mobbler/wiki/Effects#distortion)
+  * [Delay effect](https://github.com/Megaemce/mobbler/wiki/Effects#delay-effect)
+  * [Flanger](https://github.com/Megaemce/mobbler/wiki/Effects#flanger)
+  * [Reverb](https://github.com/Megaemce/mobbler/wiki/Effects#reverb)
+  * [Tremolo (Gain)](https://github.com/Megaemce/mobbler/wiki/Effects#tremolo-gain)
+  * [Tremolo (Panner)](https://github.com/Megaemce/mobbler/wiki/Effects#tremolo-panner)
+* [Output](https://github.com/Megaemce/mobbler/wiki/Outputs) modules:
+  * [Analyser](https://github.com/Megaemce/mobbler/wiki/Outputs#analyser)
+  * [Output](https://github.com/Megaemce/mobbler/wiki/Outputs#output)
+  * [Visualisation](https://github.com/Megaemce/mobbler/wiki/Outputs#visualisation)
 
-
+and if you are brave enough (and want to learn how music effect actually works) you can even recreate some of the effects:
+* [Recreating Tremolo (Gain) effect](https://github.com/Megaemce/mobbler/wiki/Tutorials#recreating-tremolo-gain-effect)
+* [Recreating Reverb effect](https://github.com/Megaemce/mobbler/wiki/Tutorials#recreating-reverb-effect)
+* [Recreating Delay effect](https://github.com/Megaemce/mobbler/wiki/Tutorials#recreating-delay-effect)
+* [Recreating Flanger effect](https://github.com/Megaemce/mobbler/wiki/Tutorials#recreating-flanger-effect)
 
 
