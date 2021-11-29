@@ -11,7 +11,7 @@ But you can also read about every module:
   * [Audio source](https://github.com/Megaemce/mobbler/wiki/Inputs#audio-sources)
   * [Oscillator](https://github.com/Megaemce/mobbler/wiki/Inputs#oscillator)
   * [Live input](https://github.com/Megaemce/mobbler/wiki/Inputs#live-input)
-* [Basic](https://github.com/Megaemce/mobbler/wiki/Basics] modules:
+* [Basic](https://github.com/Megaemce/mobbler/wiki/Basics) modules:
   * [Biquad filter](https://github.com/Megaemce/mobbler/wiki/Basics#biquad-filter)
   * [Convoler](https://github.com/Megaemce/mobbler/wiki/Basics#convoler)
   * [Delay](https://github.com/Megaemce/mobbler/wiki/Basics#delay)
