@@ -1,12 +1,12 @@
 Welcome to the <a href="https://github.com/Megaemce/mobbler"><img src="https://github.com/Megaemce/mobbler/raw/main/img/mobbler_word.svg" height="14px"/></a> wiki - tool for analog music creation and realtime visual performance in your browser. 
 
-You can learn here some basics like:
-* [What is module and what types they do have](https://github.com/Megaemce/mobbler/wiki/Modules)?
-* [How can I change module's name](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)?
-* [How can I change module's parameter name](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)?
-* [How can I open parameter's debug console](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)? 
+You can learn here about modules and their handling:
+* [What are the modules and what types do they have](https://github.com/Megaemce/mobbler/wiki/Modules)?
+* [How can I change module name](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)?
+* [How can I change module parameter name](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)?
+* [How can I open parameter debug console](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)? 
 
-But you can also read about every module:
+Check details about every module:
 * [Inputs](https://github.com/Megaemce/mobbler/wiki/Inputs) modules:
   * [Audio source](https://github.com/Megaemce/mobbler/wiki/Inputs#audio-sources)
   * [Oscillator](https://github.com/Megaemce/mobbler/wiki/Inputs#oscillator)
@@ -30,10 +30,8 @@ But you can also read about every module:
   * [Output](https://github.com/Megaemce/mobbler/wiki/Outputs#output)
   * [Visualisation](https://github.com/Megaemce/mobbler/wiki/Outputs#visualisation)
 
-and if you are brave enough (and want to learn how music effect actually works) you can even recreate some of the effects:
+And if you are brave enough (and want to learn how music effect actually works) even recreate some of the effects:
 * [Recreating Tremolo (Gain) effect](https://github.com/Megaemce/mobbler/wiki/Tutorials#recreating-tremolo-gain-effect)
 * [Recreating Reverb effect](https://github.com/Megaemce/mobbler/wiki/Tutorials#recreating-reverb-effect)
 * [Recreating Delay effect](https://github.com/Megaemce/mobbler/wiki/Tutorials#recreating-delay-effect)
 * [Recreating Flanger effect](https://github.com/Megaemce/mobbler/wiki/Tutorials#recreating-flanger-effect)
-
-
