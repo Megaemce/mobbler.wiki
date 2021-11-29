@@ -1,7 +1,7 @@
 Learn how to recreate some of the modules available in [Effects](https://github.com/Megaemce/mobbler/wiki/Effects) menu. 
 
 ## Recreating [Tremolo (Gain)](https://github.com/Megaemce/mobbler/wiki/Effects#tremolo-gain) effect
-Level: Easy
+Level: ★☆☆☆☆
 1. Create `Gain` module and rename (hover mouse over title for 1.5s) it to `Input & Output`
 2. Create `Oscillator` module
    - Leave `sine` type
@@ -13,7 +13,7 @@ Level: Easy
 ![image](https://user-images.githubusercontent.com/1651451/143019613-c82a6b50-402e-47a7-85ce-45bf996db83e.png)
 
 ## Recreating [Reverb](https://github.com/Megaemce/mobbler/wiki/Effects#reverb) effect
-Level: Medium
+Level: ★★☆☆☆
 
 1. Create four `Gain` modules
    - Rename (hover mouse over title for 1.5s) first `Gain` module to `Input`
@@ -34,7 +34,7 @@ Level: Medium
 ![image](https://user-images.githubusercontent.com/1651451/143022572-0ac5ac25-2fca-46f8-bffa-41c39a4d9e84.png)
 
 ## Recreating [Delay effect](https://github.com/Megaemce/mobbler/wiki/Effects#delay-effect)
-Level: Medium
+Level: ★★★☆☆
 
 1. Create four `Gain` modules
    - Rename (hover mouse over title for 1.5s) first `Gain` module to `Input`
@@ -58,7 +58,7 @@ Level: Medium
 ![image](https://user-images.githubusercontent.com/1651451/143023515-4f780eaa-36ed-47df-93e3-d6db6ad3a218.png)
 
 ## Recreating [Flanger](https://github.com/Megaemce/mobbler/wiki/Effects#flanger) effect
-Level: Hard
+Level: ★★★★★
 
 1. Create four `Gain` modules
    - Rename (hover mouse over title for 1.5s) first `Gain` module to `Input`
