@@ -1,4 +1,4 @@
-### Audio sources
+## Audio sources
 <table>
 <tr>
 <td>
@@ -27,7 +27,7 @@ Parameters:
 </table>
 
 
-### Oscillator
+## Oscillator
 <table>
 <tr>
 <td>
@@ -55,7 +55,7 @@ Parameters:
 </tr>
 </table>
 
-### Live input 
+## Live input 
 <table>
 <tr>
 <td>
