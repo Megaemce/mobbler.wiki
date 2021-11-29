@@ -1,4 +1,4 @@
-### Analyser
+## Analyser
 <table>
 <tr>
 <td>
@@ -21,7 +21,7 @@ Options:
 </tr>
 </table>
 
-### Output
+## Output
 <table>
 <tr>
 <td>
@@ -40,7 +40,7 @@ Input-output type:
 </tr>
 </table>
  
-### Visualisation
+## Visualisation
 <table>
 <tr>
 <td>
