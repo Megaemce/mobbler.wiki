@@ -13,7 +13,7 @@ The most basic connection is between input and output modules
 
 ![Audio source to output connection](https://user-images.githubusercontent.com/1651451/144228280-6568e761-79db-43ba-b518-28597ff0b8c8.png)
 
-Audio souce with Ouput will play any sound directly to your speakers. 
+Audio source with Output connected will play any sound directly to your speakers. 
 
 
 ## Categories
