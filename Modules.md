@@ -30,7 +30,7 @@ Some attributes of modules can be modified by the user
 
 1. Hover mouse over module title for 1.5s
 2. When the cursor will change you can start typing
-3. Save the name just by moving the mouse from the title 
+3. Save the name just by moving the mouse away from the title 
 
 ![Renaming module](https://github.com/Megaemce/mobbler/blob/main/img/renamingModule.gif)
 
@@ -38,7 +38,7 @@ Some attributes of modules can be modified by the user
 
 1. Hover mouse over parameter name for 1.5s
 2. When the cursor will change you can start typing
-3. Save the name just by moving the mouse from the parameter name
+3. Save the name just by moving the mouse away  from the parameter name
 
 ![Renaming parameter](https://github.com/Megaemce/mobbler/blob/main/img/renamingParameter.gif)
 
@@ -50,6 +50,6 @@ If you are willing to control modules even more you can open debug console which
 1. Go to the paramater that you want to edit
 2. Hover mouse over slider *value* for 1s
 3. Parameter's console will open right below the slider 
-4. You can colapse it by clicking on the hide button (<img src="https://github.com/Megaemce/mobbler/blob/main/img/hide.svg" height="14px">)
+4. You can collapse the console by clicking on the hide button (<img src="https://github.com/Megaemce/mobbler/blob/main/img/hide.svg" height="14px">)
 
 ![Opening parameter's console](https://github.com/Megaemce/mobbler/blob/main/img/openingDebug.gif)
