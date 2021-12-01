@@ -9,10 +9,12 @@ However there are also input-only and output-only modules as well.
 | "_Output_" module with audio input (on the top left) and without any output cable nor parameters' input | "_Delay Effect_" module with audio input, output cable (on the right) and three parameter's inputs (_wetness_, _delay time_ and _feedback_ in the bottom) | "_Oscillator_" module without audio input and with output cable and two parameter's input (_frequency_ and _detune_) |
 
 ## Basic connection
-The most basic connection is between input and output module. For example: 
+The most basic connection is between input and output modules
+
+![Audio source to output connection](https://user-images.githubusercontent.com/1651451/144228280-6568e761-79db-43ba-b518-28597ff0b8c8.png)
 
 Audio souce with Ouput will play any sound directly to your speakers. 
-![Audio source to output connection](https://user-images.githubusercontent.com/1651451/144228280-6568e761-79db-43ba-b518-28597ff0b8c8.png)
+
 
 ## Categories
 Modules are divied into four categories:
