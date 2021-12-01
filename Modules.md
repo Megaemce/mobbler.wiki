@@ -14,6 +14,7 @@ The most basic connection is between input and output module. For example:
 Audio souce with Ouput will play any sound directly to your speakers. 
 ![Audio source to output connection](https://user-images.githubusercontent.com/1651451/144228280-6568e761-79db-43ba-b518-28597ff0b8c8.png)
 
+## Categories
 Modules are divied into four categories:
 * [Inputs](https://github.com/Megaemce/mobbler/wiki/Inputs)
 * [Basics](https://github.com/Megaemce/mobbler/wiki/Basics)
