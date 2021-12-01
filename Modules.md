@@ -24,7 +24,7 @@ Modules are divied into four categories:
 * [Outputs](https://github.com/Megaemce/mobbler/wiki/Outputs)
 
 # Editing
-Some attributes of modules can be modified by user
+Some attributes of modules can be modified by the user
 
 ## Renaming modules
 
