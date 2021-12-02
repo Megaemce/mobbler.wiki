@@ -67,7 +67,7 @@ Parameters:
 <li><b>Bar width</b>: Audio to line detail factor. Less make more details visible</li>
  <li><b>Line width</b>: Line width in pixels</li>
  <li><b>Symmetries</b>: Number of kaleidoscope reflection</li>
-<li><b>Scale divider</b>: Effect quite similar to zoom. Less make the line closer</li>
+<li><b>Line flatness</b>: Roughness of the line. Move make the line more detailed</li>
 
 </ul>
 </td>
