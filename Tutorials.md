@@ -85,7 +85,7 @@ Instruction:
      - Rename `Depth`'s gain name to `Depth`
        - Open debug option for `Depth` slider 
          - Change `Max` to `0.01`
-         - Change `Step` to `0.001`
+         - Change `Step` to `0.0001` (you can even put here value like `0.0000001` to see more precisely how oscillator controls delay time)
          - Change `Current` to `0.002`
 2. Create one `Delay` module
    - Open debug option for delay time slider 
@@ -106,6 +106,7 @@ Instruction:
    - `Delay` with `Output`
    - `Delay` with `Feedback`
    - `Feedback` with `Input`
-6. _Flanger_ module with all its parameters is ready!
+6. Start the `Oscillator`
+7. _Flanger_ module with all its parameters is ready!
 
 ![image](https://user-images.githubusercontent.com/1651451/143058249-d9692e63-95f2-4809-828d-753bd962a8b1.png)
