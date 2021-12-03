@@ -89,8 +89,8 @@ Instruction:
          - Change `Current` to `0.002`
 2. Create one `Delay` module
    - Open debug option for delay time slider 
-     - Change `Step` to `0.0001`
      - Change `Max` to `0.01`
+     - Change `Step` to `0.001`
      - Change `Current` to `0.005`
 4. Create one `Oscillator` module
    - Leave `sine` type
