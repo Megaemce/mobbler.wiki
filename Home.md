@@ -10,12 +10,14 @@ Check details about every module:
 * [Inputs](https://github.com/Megaemce/mobbler/wiki/Inputs) modules:
   * [Audio source](https://github.com/Megaemce/mobbler/wiki/Inputs#audio-sources)
   * [Oscillator](https://github.com/Megaemce/mobbler/wiki/Inputs#oscillator)
+  * [Pulse oscillator](https://github.com/Megaemce/mobbler/wiki/Inputs#pulse-oscillator)
   * [Live input](https://github.com/Megaemce/mobbler/wiki/Inputs#live-input)
 * [Basic](https://github.com/Megaemce/mobbler/wiki/Basics) modules:
   * [Biquad filter](https://github.com/Megaemce/mobbler/wiki/Basics#biquad-filter)
   * [Convoler](https://github.com/Megaemce/mobbler/wiki/Basics#convoler)
   * [Delay](https://github.com/Megaemce/mobbler/wiki/Basics#delay)
   * [Dynamics compressor](https://github.com/Megaemce/mobbler/wiki/Basics#dynamics-compressor)
+  * [Parameter envelope](https://github.com/Megaemce/mobbler/wiki/Basics#envelope)
   * [Gain](https://github.com/Megaemce/mobbler/wiki/Basics#gain)
   * [Stero panner](https://github.com/Megaemce/mobbler/wiki/Basics#stereo-panner)
 * [Effects](https://github.com/Megaemce/mobbler/wiki/Effects):
