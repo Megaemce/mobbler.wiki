@@ -104,6 +104,35 @@ Parameters:
 </tr>
 </table>
 
+## Envelope
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/1651451/146603116-d53e6bc4-f66c-4ba4-a367-36b90c098ea8.png"/>
+</td>
+<td>
+Description:
+<ul>
+<li>Describes how a sound changes over time. When connected to parameter it works like a looper</li>
+</ul>
+Input-output type:
+<ul>
+<li>Output (parameter only)</li>
+</ul>
+Parameters:
+<ul>
+<li><b>Delay</b>: Number of second by which envelope start will be delayed</li>
+<li><b>Attack</b>: Time taken for initial run-up of level from nil to peak, beginning when the key is pressed</li>
+<li><b>Decay</b>: Time taken for the subsequent run down from the attack level to the designated sustain level</li>
+<li><b>Sustain</b>: Level during the main sequence of the sound's duration, until the key is released</li>
+<li><b>Hold</b>: Number of second by which sound will be played on the sustain level</li>
+<li><b>Release</b>: Time taken for the level to decay from the sustain level to zero after the key is released</li>
+</ul>
+</td>
+</tr>
+</table>
+
+
 ## Gain
 <table>
 <tr>
