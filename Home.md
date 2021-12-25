@@ -9,6 +9,7 @@ You can learn here about modules and their handling:
 Check details about every module:
 * [Inputs](https://github.com/Megaemce/mobbler/wiki/Inputs) modules:
   * [Audio source](https://github.com/Megaemce/mobbler/wiki/Inputs#audio-sources)
+  * [Offset](https://github.com/Megaemce/mobbler/wiki/Inputs#offset)
   * [Oscillator](https://github.com/Megaemce/mobbler/wiki/Inputs#oscillator)
   * [Pulse oscillator](https://github.com/Megaemce/mobbler/wiki/Inputs#pulse-oscillator)
   * [Live input](https://github.com/Megaemce/mobbler/wiki/Inputs#live-input)
