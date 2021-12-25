@@ -3,14 +3,14 @@ Learn how to recreate some of the modules available in [Effects](https://github.
 ## Recreating [Tremolo (Gain)](https://github.com/Megaemce/mobbler/wiki/Effects#tremolo-gain) effect
 Level: ★☆☆☆☆
 
-> To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li></ul>
+> To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li><li>[How to rename parameter](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)</li></ul>
 
 Instruction:
 1. Create `Gain` module and rename it to `Input & Output`
 2. Create `Oscillator` module
    - Leave `sine` type
    - Change `Frequency` value to `3 Hz` 
-   - Change `Oscillator`'s frequency name to `Speed` (hover mouse over parameter name for 1.5s)
+   - Change `Oscillator`'s frequency name to `Speed`
 3. Connect `Oscillator` with `Input`'s gain parameter
 4. _Tremolo_ module with all its parameters is ready!
 
@@ -47,7 +47,7 @@ Level: ★★★☆☆
 
 Instruction:
 1. Create four `Gain` modules
-   - Rename (hover mouse over title for 1.5s) first `Gain` module to `Input`
+   - Rename first `Gain` module to `Input`
    - Rename second `Gain` module to `Output`
    - Rename third `Gain` module to `Wetness`
      - Change `Wetness`'s gain name to `Wetness`
