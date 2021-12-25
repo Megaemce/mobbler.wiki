@@ -26,6 +26,28 @@ Parameters:
 </tr>
 </table>
 
+## Offset
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/1651451/147394875-b3e1637b-a3d7-4c56-9937-f39a7b548d04.png"/>
+</td>
+<td>
+Description:
+<ul>
+<li>Outputs a constant, unchanging signal at given amplitude</li>
+</ul>
+Input-output type:
+<ul>
+<li>Output only</li>
+</ul>
+Parameters:
+<ul>
+<li><b>Offset</b>: Amplitude of single unchanging value</li>
+</ul>
+</td>
+</tr>
+</table>
 
 ## Oscillator
 <table>
