@@ -96,7 +96,7 @@ Input-output type:
 </ul>
 Options:
 <ul>
-<li><b><a href="https://en.wikipedia.org/wiki/Impulse_response">IR</a> list</b>: Different types of preloaded IR</li>
+<li><b>IR list</b>: Different types of preloaded <a href="https://en.wikipedia.org/wiki/Impulse_response">IR</a></li>
 </ul>
 Parameters:
 <ul>
