@@ -1,3 +1,29 @@
+## Chorus 
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/1651451/147491754-f1418b0b-1972-4c93-b3c1-d67375c794ca.png"/>
+</td>
+<td>
+Description:
+<ul>
+<li>Creates a multiple copies of a signal, varying its pitch and then mixing the modulated copies with the original signal</li>
+</ul>
+Input-output type:
+<ul>
+<li>Input & Output</li>
+</ul>
+Parameters:
+<ul>
+<li><b>Delay time</b>: Number of seconds from input signal to be storage and play back</li>
+<li><b>Depth</b>: Length of the effect</li>
+<li><b>Feedback</b>: The return of a portion of the output signal back into delay loop</li>
+<li><b>Speed</b>: Frequency of oscillator that makes change in delay time</li>
+</ul>
+</td>
+</tr>
+</table>
+
 ## Distortion
 <table>
 <tr>
