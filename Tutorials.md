@@ -67,54 +67,8 @@ Instruction:
 
 ![image](https://user-images.githubusercontent.com/1651451/143023515-4f780eaa-36ed-47df-93e3-d6db6ad3a218.png)
 
-## Recreating [Chorus](https://github.com/Megaemce/mobbler/wiki/Effects#chorus) effect
-Level: ★★★★☆
-> To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li><li>[How to rename parameter](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)</li><li>[How to open parameter's debug option](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)</li></ul>
-1. Create seven `Gain` modules
-   - Rename first `Gain` module to `Input`
-   - Rename second `Gain` module to `Output`
-   - Rename third `Gain` module to `Feedback`
-     - Rename `Feedback`'s gain name to `Feedback`
-       - Open debug option for `Feedback` slider
-         - Change `Max` to `1`
-         - Change `Current` to `0.6` 
-   - Rename fourth `Gain` module to `Depth L`
-     - Rename `Depth`'s gain name to `Depth L`
-       - Open debug option for `Depth L` slider 
-         - Change `Max` to `1`
-         - Change `Current` to `0.4`
-   - Rename fifth `Gain` module to `Depth R`
-     - Rename `Depth`'s gain name to `Depth R`
-       - Open debug option for `Depth R` slider 
-         - Change `Max` to `1`
-         - Change `Min` to `-1`
-         - Change `Current` to `-0.4`
-   - Rename sixth `Gain` module to `Wetness`
-     - Rename `Wetness`'s gain name to `Wetness`
-   - Rename fifth `Gain` module to `Dryness`
-     - Rename `Dryness`'s gain name to `Dryness`
-2. Create two `Delay` modules
-   - Rename first `Delay` module to `Delay L`
-     - Set the value to `0.5`
-   - Rename second `Delay` module to `Delay R`
-     - Set the value to `0.5`
-3. Create two `Oscillator` modules
-   - Rename first `Oscillator` module to `Speed L`
-     - Rename `Speed L`'s frequency name to `Speed L`
-       - Set the value to `0.1`
-   - Rename second `Oscillator` module to `Speed R`
-     - Rename `Speed R`'s frequency name to `Speed R`
-       - Set the value to `0.1`
-4. Connect them them as follows:
-   - `` with ``
-   - `` with ``
-5. _Chorus_ module with all its parameters is ready!
-
-![image](https://user-images.githubusercontent.com/1651451/147487317-f3611069-a044-4fa1-97a7-00e899b86ee8.png)
-
-
 ## Recreating [Flanger](https://github.com/Megaemce/mobbler/wiki/Effects#flanger) effect
-Level: ★★★★★
+Level: ★★★★☆
 
 > To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li><li>[How to rename parameter](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)</li><li>[How to open parameter's debug option](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)</li></ul>
 
@@ -156,3 +110,60 @@ Instruction:
 7. _Flanger_ module with all its parameters is ready!
 
 ![image](https://user-images.githubusercontent.com/1651451/143058249-d9692e63-95f2-4809-828d-753bd962a8b1.png)
+
+## Recreating [Chorus](https://github.com/Megaemce/mobbler/wiki/Effects#chorus) effect
+Level: ★★★★★
+> To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li><li>[How to rename parameter](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)</li><li>[How to open parameter's debug option](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)</li></ul>
+1. Create seven `Gain` modules
+   - Rename first `Gain` module to `Input`
+   - Rename second `Gain` module to `Output`
+   - Rename third `Gain` module to `Feedback`
+     - Rename `Feedback`'s gain name to `Feedback`
+       - Open debug option for `Feedback` slider
+         - Change `Max` to `1`
+         - Change `Current` to `0.6` 
+   - Rename fourth `Gain` module to `Depth L`
+     - Rename `Depth L`'s gain name to `Depth L`
+       - Open debug option for `Depth L` slider 
+         - Change `Max` to `1`
+         - Change `Current` to `0.4`
+   - Rename fifth `Gain` module to `Depth R`
+     - Rename `Depth R`'s gain name to `Depth R`
+       - Open debug option for `Depth R` slider 
+         - Change `Max` to `1`
+         - Change `Min` to `-1`
+         - Change `Current` to `-0.4`
+   - Rename sixth `Gain` module to `Wetness`
+     - Rename `Wetness`'s gain name to `Wetness`
+   - Rename fifth `Gain` module to `Dryness`
+     - Rename `Dryness`'s gain name to `Dryness`
+2. Create two `Delay` modules
+   - Rename first `Delay` module to `Delay L`
+     - Set the value to `0.5`
+   - Rename second `Delay` module to `Delay R`
+     - Set the value to `0.5`
+3. Create two `Oscillator` modules
+   - Rename first `Oscillator` module to `Speed L`
+     - Rename `Speed L`'s frequency name to `Speed L`
+       - Set the value to `0.1`
+   - Rename second `Oscillator` module to `Speed R`
+     - Rename `Speed R`'s frequency name to `Speed R`
+       - Set the value to `0.1`
+4. Connect them them as follows:
+   - `Input` with `Feedback`
+   - `Feedback` with `Delay R`
+   - `Feedback` with `Delay L`
+   - `Delay L` with `Wetness`
+   - `Delay R` with `Wetness`
+   - `Wetness` with `Output`
+   - `Output` with `Feedback` (create a loop)
+   - `Speed L` with `Depth L`
+   - `Depth L` with `Delay L`'s delay time parameter
+   - `Speed R` with `Depth R`
+   - `Depth R` with `Delay R`'s delay time parameter
+   - `Input` with `Dryness`
+   - `Dryness` with `Output`
+5. Start both `Speed` modules
+6. _Chorus_ module with all its parameters is ready!
+
+![image](https://user-images.githubusercontent.com/1651451/147488700-29f0ab4f-c249-4d78-94b5-ad2e359e6686.png)
