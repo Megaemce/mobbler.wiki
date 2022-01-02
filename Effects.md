@@ -2,7 +2,7 @@
 <table>
 <tr>
 <td>
-<img src="https://user-images.githubusercontent.com/1651451/147491754-f1418b0b-1972-4c93-b3c1-d67375c794ca.png"/>
+<img src="https://user-images.githubusercontent.com/1651451/147491754-f1418b0b-1972-4c93-b3c1-d67375c794ca.png" width="100%"/>
 </td>
 <td>
 Description:
