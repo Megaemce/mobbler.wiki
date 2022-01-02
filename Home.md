@@ -16,12 +16,12 @@ Check details about every module:
 * Basic modules:
   * [Biquad filter](https://github.com/Megaemce/mobbler/wiki/Basics#biquad-filter)
   * [Convoler](https://github.com/Megaemce/mobbler/wiki/Basics#convoler)
-  * [Convoler](https://github.com/Megaemce/mobbler/wiki/Basics#convoler)
   * [Crossfade](https://github.com/Megaemce/mobbler/wiki/Basics#crossfade)
   * [Delay](https://github.com/Megaemce/mobbler/wiki/Basics#delay)
   * [Dynamics compressor](https://github.com/Megaemce/mobbler/wiki/Basics#dynamics-compressor)
-  * [Parameter envelope](https://github.com/Megaemce/mobbler/wiki/Basics#envelope)
+  * [Equalizer](https://github.com/Megaemce/mobbler/wiki/Basics#equalizer)
   * [Gain](https://github.com/Megaemce/mobbler/wiki/Basics#gain)
+  * [Parameter envelope](https://github.com/Megaemce/mobbler/wiki/Basics#envelope)
   * [Stero panner](https://github.com/Megaemce/mobbler/wiki/Basics#stereo-panner)
 * Effects:
   * [Chorus](https://github.com/Megaemce/mobbler/wiki/Effects#chorus)
