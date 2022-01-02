@@ -46,12 +46,36 @@ Input-output type:
 </ul>
 Options:
 <ul>
-<li><b><a href="https://en.wikipedia.org/wiki/Impulse_response">IR</a> list</b>: Different types of preloaded IR</li>
+<li><b>IR list</b>: Different types of preloaded <a href="https://en.wikipedia.org/wiki/Impulse_response">IR</a></li>
 <li><b>Normalizer</b>: Apply a fixed amount of gain to audio so that the highest peak is set at the highest acceptable recording level</li>
 </ul>
 </td>
 </tr>
 </table> 
+
+## Crossfade
+
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/1651451/147878697-97e49d03-809e-42e4-9fc1-d5e8388306fa.png"/>
+</td>
+<td>
+Description:
+<ul>
+<li>Makes smooth transition between the two inputs. If more inputs will be added first one will be dropped and replaced by second. The new input will become second track.</li>
+</ul>
+Input-output type:
+<ul>
+<li>Input & Output</li>
+</ul>
+Parameters:
+<ul>
+<li><b>Ratio:</b> Crossfade ratio between input one and two. 0 is full first, 100 is full second</li>
+</ul>
+</td>
+</tr>
+</table>
 
 ## Delay
 <table>
@@ -132,6 +156,29 @@ Parameters:
 </tr>
 </table>
 
+## Equalizer
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/1651451/147878811-241c932a-9d26-4edb-9a53-fe3da737b70d.png"/>
+</td>
+<td>
+Description:
+<ul>
+<li>Adjusting the volume of different frequency bands within an audio signal</li>
+</ul>
+Input-output type:
+<ul>
+<li>Input & Output</li>
+</ul>
+Parameters:
+<ul>
+<li><b><i>XXX</i>HZ</b>: Boost or an attenuation of frequency XXXHz</li>
+<li><b>Band width</b>: Controls the width of the frequency band. The greater the value, the larger the frequency band</li>
+</ul>
+</td>
+</tr>
+</table>
 
 ## Gain
 <table>
