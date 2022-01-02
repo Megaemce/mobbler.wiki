@@ -7,13 +7,13 @@ You can learn here about modules and their handling:
 * [How can I open parameter debug console](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)? 
 
 Check details about every module:
-* [Inputs](https://github.com/Megaemce/mobbler/wiki/Inputs) modules:
+* Inputs modules:
   * [Audio source](https://github.com/Megaemce/mobbler/wiki/Inputs#audio-sources)
   * [Offset](https://github.com/Megaemce/mobbler/wiki/Inputs#offset)
   * [Oscillator](https://github.com/Megaemce/mobbler/wiki/Inputs#oscillator)
   * [Pulse oscillator](https://github.com/Megaemce/mobbler/wiki/Inputs#pulse-oscillator)
   * [Live input](https://github.com/Megaemce/mobbler/wiki/Inputs#live-input)
-* [Basic](https://github.com/Megaemce/mobbler/wiki/Basics) modules:
+* Basic modules:
   * [Biquad filter](https://github.com/Megaemce/mobbler/wiki/Basics#biquad-filter)
   * [Convoler](https://github.com/Megaemce/mobbler/wiki/Basics#convoler)
   * [Delay](https://github.com/Megaemce/mobbler/wiki/Basics#delay)
@@ -21,14 +21,16 @@ Check details about every module:
   * [Parameter envelope](https://github.com/Megaemce/mobbler/wiki/Basics#envelope)
   * [Gain](https://github.com/Megaemce/mobbler/wiki/Basics#gain)
   * [Stero panner](https://github.com/Megaemce/mobbler/wiki/Basics#stereo-panner)
-* [Effects](https://github.com/Megaemce/mobbler/wiki/Effects):
+* Effects:
+  * [Chorus](https://github.com/Megaemce/mobbler/wiki/Effects#chorus)
   * [Distortion](https://github.com/Megaemce/mobbler/wiki/Effects#distortion)
   * [Delay effect](https://github.com/Megaemce/mobbler/wiki/Effects#delay-effect)
   * [Flanger](https://github.com/Megaemce/mobbler/wiki/Effects#flanger)
   * [Reverb](https://github.com/Megaemce/mobbler/wiki/Effects#reverb)
   * [Tremolo (Gain)](https://github.com/Megaemce/mobbler/wiki/Effects#tremolo-gain)
   * [Tremolo (Panner)](https://github.com/Megaemce/mobbler/wiki/Effects#tremolo-panner)
-* [Output](https://github.com/Megaemce/mobbler/wiki/Outputs) modules:
+  * [WahWah](https://github.com/Megaemce/mobbler/wiki/Effects#wahwah)
+* Output modules:
   * [Analyser](https://github.com/Megaemce/mobbler/wiki/Outputs#analyser)
   * [Output](https://github.com/Megaemce/mobbler/wiki/Outputs#output)
   * [Visualisation](https://github.com/Megaemce/mobbler/wiki/Outputs#visualisation)
