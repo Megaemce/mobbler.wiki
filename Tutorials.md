@@ -73,7 +73,7 @@ Level: ★★★★☆
 > To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li><li>[How to rename parameter](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)</li><li>[How to open parameter's debug option](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)</li></ul>
 
 Instruction:
-1. Create four `Gain` modules
+1. Create thtee `Gain` modules
    - Rename first `Gain` module to `Input`
    - Rename second `Gain` module to `Output`
    - Rename third `Gain` module to `Feedback`
@@ -81,16 +81,10 @@ Instruction:
        - Open debug option for `Feedback` slider
          - Change `Max` to `1`
          - Change `Current` to `0.5` 
-   - Rename fourth `Gain` module to `Depth`
-     - Rename `Depth`'s gain name to `Depth`
-       - Open debug option for `Depth` slider 
-         - Change `Max` to `0.01`
-         - Change `Step` to `0.0001` (you can even put here value like `0.0000001` to see more precisely how oscillator controls delay time)
-         - Change `Current` to `0.002`
 2. Create one `Delay` module
    - Open debug option for delay time slider 
      - Change `Max` to `0.01`
-     - Change `Step` to `0.001`
+     - Change `Step` to `0.001` (you can even put here value like `0.0000001` to see more precisely how oscillator controls delay time)
      - Change `Current` to `0.005`
 4. Create one `Oscillator` module
    - Leave `sine` type
@@ -98,9 +92,13 @@ Instruction:
      - Open debug option for `Speed` slider
        - Change `Max` to `1`
        - Change `Current` to `0.25`
+   - Rename `Oscillator`'s amplitude name to `Depth`
+       - Open debug option for `Depth` slider 
+         - Change `Max` to `0.01`
+         - Change `Step` to `0.001` 
+         - Change `Current` to `0.002`
 5. Connect them as follows:
-   - `Oscillator` with `Depth`
-   - `Depth` with `Delay`'s `Delay time` parameter
+   - `Oscillator` with `Delay time` parameter
    - `Input` with `Output`
    - `Input` with `Delay`
    - `Delay` with `Output`
@@ -109,7 +107,7 @@ Instruction:
 6. Start the `Oscillator`
 7. _Flanger_ module with all its parameters is ready!
 
-![image](https://user-images.githubusercontent.com/1651451/143058249-d9692e63-95f2-4809-828d-753bd962a8b1.png)
+![image](https://user-images.githubusercontent.com/1651451/147859664-25023853-47c1-45fb-9cf8-bd0ab4bc93a4.png)
 
 ## Recreating [Chorus](https://github.com/Megaemce/mobbler/wiki/Effects#chorus) effect
 Level: ★★★★★
