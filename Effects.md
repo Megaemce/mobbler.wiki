@@ -2,9 +2,6 @@
 <table>
 <tr>
 <td>
-<img src="https://user-images.githubusercontent.com/1651451/147491754-f1418b0b-1972-4c93-b3c1-d67375c794ca.png"/>
-</td>
-<td>
 Description:
 <ul>
 <li>Creates a multiple copies of a signal, varying its pitch and then mixing the modulated copies with the original signal</li>
@@ -20,6 +17,9 @@ Parameters:
 <li><b>Feedback</b>: The return of a portion of the output signal back into delay loop</li>
 <li><b>Speed</b>: Frequency of oscillator that makes change in delay time</li>
 </ul>
+</td>
+<td>
+<img src="https://user-images.githubusercontent.com/1651451/147491754-f1418b0b-1972-4c93-b3c1-d67375c794ca.png"/>
 </td>
 </tr>
 </table>
