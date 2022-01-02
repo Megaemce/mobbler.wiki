@@ -4,8 +4,9 @@ Second order <a href="https://en.wikipedia.org/wiki/Infinite_impulse_response">I
 Options:
 * **Type list**: Filtering algorithm the node is implementing
 
-As every parameter got different meaning depand on filtering algorithm type check parameters' hint in live version for better description.<br>
 Parameters:
+>As every parameter got different meaning depand on filtering algorithm type check parameters' hint in live version for better description.<br>
+
 * **Frequency**
 * **Detune**
 * **Q**
