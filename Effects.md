@@ -2,7 +2,7 @@
 <table>
 <tr>
 <td>
-<img src="https://user-images.githubusercontent.com/1651451/147491754-f1418b0b-1972-4c93-b3c1-d67375c794ca.png" width="100%"/>
+<img src="https://user-images.githubusercontent.com/1651451/147491754-f1418b0b-1972-4c93-b3c1-d67375c794ca.png"/>
 </td>
 <td>
 Description:
@@ -174,6 +174,55 @@ Input-output type:
 Parameters:
 <ul>
 <li><b>Speed</b>: Frequency of oscillator that makes trembling effect</li>
+</ul>
+</td>
+</tr>
+</table>
+
+## Vibrato
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/1651451/147878921-2b3de19a-ef31-434b-b7e8-8854720a7f35.png"/>
+</td>
+<td>
+Description:
+<ul>
+<li>Regular, pulsating change of pitch</li>
+</ul>
+Input-output type:
+<ul>
+<li>Input & Output</li>
+</ul>
+Parameters:
+<ul>
+<li><b>Width</b>: Width of the sine wave used in vibrato. More make the sound more distorted</li>
+<li><b>Speed</b>: Frequency of oscillator that makes change in simulated periodic variations of pitch</li>
+</ul>
+</td>
+</tr>
+</table>
+
+## WahWah
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/1651451/147878990-8678781b-12ef-45bb-94f3-0022bd84f9ff.png"/>
+</td>
+<td>
+Description:
+<ul>
+<li>Altering the resonance of musical notes to extend expressiveness, sounding much like a human voice saying the syllable wah</li>
+</ul>
+Input-output type:
+<ul>
+<li>Input & Output</li>
+</ul>
+Parameters:
+<ul>
+<li><b>Speed</b>: Frequency of oscillator that change bandpass inital frequency</li>
+<li><b>Q</b>: Controls the width of the band. The width becomes narrower as the Q value increases</li>
+<li><b>Depth</b>: Depth of the bandpass change from oscillator</li>
 </ul>
 </td>
 </tr>
