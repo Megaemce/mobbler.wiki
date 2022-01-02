@@ -1,31 +1,3 @@
-## Test
-<table>
-<tr><th>Parameters</th><th>Other details</th><tr>
-<tr><td>
-
-**Speed**
-> Frequency of oscillator that change bandpass inital frequency
-
-**Q**
-> Controls the width of the band. The width becomes narrower as the Q value increases
-
-**Depth**
-> Depth of the bandpass change from oscillator
-
-</td><td valign="top">
-
-I/O type:
-* Input & Output
-
-Code: 
-* [wahwah.js](https://github.com/Megaemce/mobbler/blob/main/js/modules/effects/wahwah.js)
-
-</td><tr>
-</table>
-
-![image](https://user-images.githubusercontent.com/1651451/147883571-9209fa5c-5687-44c8-98a9-3ba0cfb57d04.png)
-
-
 ## Chorus 
 Description:
 * Creates a multiple copies of a signal, varying its pitch and then mixing the modulated copies with the original signal
