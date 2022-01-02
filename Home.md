@@ -19,9 +19,9 @@ Check details about every module:
   * [Crossfade](https://github.com/Megaemce/mobbler/wiki/Basics#crossfade)
   * [Delay](https://github.com/Megaemce/mobbler/wiki/Basics#delay)
   * [Dynamics compressor](https://github.com/Megaemce/mobbler/wiki/Basics#dynamics-compressor)
+  * [Envelope](https://github.com/Megaemce/mobbler/wiki/Basics#envelope)
   * [Equalizer](https://github.com/Megaemce/mobbler/wiki/Basics#equalizer)
   * [Gain](https://github.com/Megaemce/mobbler/wiki/Basics#gain)
-  * [Parameter envelope](https://github.com/Megaemce/mobbler/wiki/Basics#envelope)
   * [Stero panner](https://github.com/Megaemce/mobbler/wiki/Basics#stereo-panner)
 * Effects:
   * [Chorus](https://github.com/Megaemce/mobbler/wiki/Effects#chorus)
@@ -31,6 +31,7 @@ Check details about every module:
   * [Reverb](https://github.com/Megaemce/mobbler/wiki/Effects#reverb)
   * [Tremolo (Gain)](https://github.com/Megaemce/mobbler/wiki/Effects#tremolo-gain)
   * [Tremolo (Panner)](https://github.com/Megaemce/mobbler/wiki/Effects#tremolo-panner)
+  * [Vibrato](https://github.com/Megaemce/mobbler/wiki/Effects#vibrato)
   * [WahWah](https://github.com/Megaemce/mobbler/wiki/Effects#wahwah)
 * Output modules:
   * [Analyser](https://github.com/Megaemce/mobbler/wiki/Outputs#analyser)
