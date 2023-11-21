@@ -14,7 +14,7 @@ The most basic connection is between input and output modules
 
 <img src="https://github.com/Megaemce/mobbler/assets/1651451/05136993-9647-43e3-bfdf-71249e3d6a36.png" width="500"/>
 
-Audio source with Output connected will play any sound directly to your speakers. 
+Audio source connected with Output will play any sound directly to your speakers. 
 
 
 ## Categories
