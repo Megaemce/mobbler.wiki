@@ -139,7 +139,8 @@ Input-output type:
 ![image](https://user-images.githubusercontent.com/1651451/147878921-2b3de19a-ef31-434b-b7e8-8854720a7f35.png)
 
 ## WahWah
-Altering the resonance of musical notes to extend expressiveness, sounding much like a human voice saying the syllable wah
+Description:
+* Altering the resonance of musical notes to extend expressiveness, sounding much like a human voice saying the syllable wah
 
 Parameters:
 * **Speed**: Frequency of oscillator that change bandpass inital frequency
