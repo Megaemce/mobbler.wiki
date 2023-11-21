@@ -11,7 +11,7 @@ Check details about every module:
 <thead>
   <tr>
     <th>Inputs</th>
-    <th>Bascis</th>
+    <th>Basics</th>
     <th>Effects</th>
     <th>Outputs</th>
   </tr>
