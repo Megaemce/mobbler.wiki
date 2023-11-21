@@ -43,7 +43,7 @@ Some attributes of modules can be modified by the user
 ![Renaming parameter](https://github.com/Megaemce/mobbler/blob/main/img/renamingParameter.gif)
 
 # Debug console
-If you are willing to control modules even more you can open debug console which allows you to modify all of its parameter's settings
+If you want to control the modules even more, you can open the debug console, which allows you to modify all its parameter settings
 
 ## Opening parameter's console
 
