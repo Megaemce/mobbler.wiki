@@ -1,7 +1,6 @@
 Module is a single audio node with/without parameters. 
 
-Most of modules are input-output enabled thus could be used in a middle connection between other modules. 
-However there are also input-only and output-only modules as well.
+Most modules have an I/O function, so they can be used as a middle connection between other modules. However, there are also input-only and output-only modules.
 
 
 | Input-only module| Input-output module | Output-only module |
