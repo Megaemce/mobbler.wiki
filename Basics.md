@@ -7,7 +7,9 @@ Input-output type:
 Options:
 * **Type list**: Filtering algorithm the node is implementing
 
-As every parameter got different meaning depand on filtering algorithm type check parameters' hint in live version for better description.<br>
+> [!NOTE] 
+> Since each parameter has a different meaning, depending on the type of filtering algorithm, please check the parameter hint in the live version for a better description.
+
 Parameters:
 * **Frequency**
 * **Detune**
@@ -17,8 +19,7 @@ Parameters:
 <img src="https://user-images.githubusercontent.com/1651451/142767534-9a52983d-065b-4eca-bd62-781bf866b7a5.png"/>
 
 ## Convoler
-
-Takes the sonic properties of a real world object (acoustic space, analogue gear etc) and applys those to a given signal to mimic the sound of the original device/space
+Takes the sonic properties of a real-world object (acoustic space, analog equipment, etc.) and applies them to a given signal to mimic the sound of the original device/space
 
 Input-output type:
 * Input & Output
@@ -70,7 +71,7 @@ Parameters:
 <img src="https://user-images.githubusercontent.com/1651451/142767638-1086e53a-d271-4d82-acfd-0f5d859a6cf6.png"/>
 
 ## Envelope
-Describes how a sound changes over time. When connected to parameter it works like a looper
+Describes how sound changes over time. When connected to a parameter, it works like a looper
 
 Input-output type:
 * Output (parameter only)
