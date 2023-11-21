@@ -18,7 +18,7 @@ Audio source connected with Output will play any sound directly to your speakers
 
 
 ## Categories
-Modules are divied into four categories:
+Modules are divided into four categories:
 * [Inputs](https://github.com/Megaemce/mobbler/wiki/Inputs)
 * [Basics](https://github.com/Megaemce/mobbler/wiki/Basics)
 * [Effects](https://github.com/Megaemce/mobbler/wiki/Effects)
