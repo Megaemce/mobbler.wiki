@@ -2,7 +2,7 @@
 <table>
 <tr>
 <td>
-<img src="https://github.com/Megaemce/mobbler/assets/1651451/0f6e8ced-3737-4049-a7c2-c84856fa46ad.png" width="200" height="200"/>
+<img src="https://github.com/Megaemce/mobbler/assets/1651451/0f6e8ced-3737-4049-a7c2-c84856fa46ad.png" width="300" height="200"/>
 </td>
 <td>
 
