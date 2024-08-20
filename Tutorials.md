@@ -73,7 +73,7 @@ Level: ★★★★☆
 > To complete this task you will need to know:<br><ul><li>[How to rename module](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-modules)</li><li>[How to rename parameter](https://github.com/Megaemce/mobbler/wiki/Modules#renaming-parameters)</li><li>[How to open parameter's debug option](https://github.com/Megaemce/mobbler/wiki/Modules#opening-parameters-console)</li></ul>
 
 Instruction:
-1. Create thtee `Gain` modules
+1. Create three `Gain` modules
    - Rename first `Gain` module to `Input`
    - Rename second `Gain` module to `Output`
    - Rename third `Gain` module to `Feedback`
